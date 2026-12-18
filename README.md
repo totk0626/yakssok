@@ -28,6 +28,17 @@ The App Store and Google Play launch is being prepared now. The source code live
   <img src="screenshots/family.png" width="200" alt="Family: receive a family member's records or share your own">
 </p>
 
+## Pill identification, step by step
+
+One photo of three loose pills. The model marks where each pill is and reads its face; the phone does the rest. Each pill gets its own page with up to three official candidates, best first. Picking one offers to add it to the medicine shelf or save it to the lookup history, then moves on to the next pill. If none fits, the user corrects the imprint, shape or colour and the list is re-ranked on the phone.
+
+<p>
+  <img src="screenshots/pill-found.png" width="200" alt="Three pills found and numbered on the photo">
+  <img src="screenshots/pill-candidates.png" width="200" alt="Pill 1 of 3: the pill as photographed and three official candidates">
+  <img src="screenshots/pill-picked.png" width="200" alt="A candidate picked, with add to shelf and save buttons">
+  <img src="screenshots/pill-fix-shape.png" width="200" alt="Correcting the pill's shape when no candidate fits">
+</p>
+
 ## How it is built
 
 | Part | What it uses |

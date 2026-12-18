@@ -2,7 +2,7 @@
 
 **A medication companion for Korean families: scan a prescription, identify a loose pill from a photo, and never miss a dose.**
 
-Yakssok (약쏙, "pills, neatly") is an iOS and Android app built solo with Expo / React Native. It turns the paper a Korean pharmacy hands you into a schedule, explains each medicine in plain words, and lets a family member keep an eye on a parent's doses.
+Yakssok (약쏙, "pills, neatly") is an iOS and Android app built with Expo / React Native. It turns the paper a Korean pharmacy hands you into a schedule, explains each medicine in plain words, and lets a family member keep an eye on a parent's doses.
 
 The App Store and Google Play launch is being prepared now. The source code lives in a private repository; this page shows what the app does and how it is built.
 

@@ -17,6 +17,7 @@ The App Store and Google Play launch is being prepared now. The source code live
 
 - **Prescription and pill-bag scan.** Photograph a prescription or a pharmacy pill bag. The app reads the medicine names, matches each one to the official product record, and sets up when to take it (morning, lunch, evening, bedtime, or only when needed).
 - **Pill identification from two photos.** Spread the loose pills out, take a photo, flip each pill where it lies, take a second photo. The model only describes what it sees on each pill (imprint, shape, colour, score line, tablet or capsule). The phone then pairs each pill across the two photos and ranks the official MFDS pill-identification table of **25,490 pills** on the device. Each pill gets its own page with up to three candidates. If none fits, the user fixes the imprint, shape or colour and the app re-ranks instantly, for free, with no second AI call.
+- **Search by name.** Type a product name and the app searches the official product list stored on the phone, with the pill photo, maker and category on each result.
 - **Safety checks.** Duplicate active ingredients across medicines (for example a cold medicine that also contains acetaminophen) are flagged on the shelf and in the detail page, with the official MFDS text one tap away.
 - **똑똑약사AI, a medicine Q&A assistant.** Ask about a medicine from its detail page. Answers are grounded in the official product text and clearly marked as AI, never as a diagnosis.
 - **Family care.** A guardian links to a parent's phone with an 8-digit code, sees today's doses and the month's record, and with permission can change dose times remotely. An easy mode with large text and a full-screen alarm is built for older users.
@@ -24,8 +25,11 @@ The App Store and Google Play launch is being prepared now. The source code live
 
 <p>
   <img src="screenshots/add.png" width="200" alt="Add menu: find a medicine, register a prescription, add a supplement">
+  <img src="screenshots/search.png" width="200" alt="Name search over the official product list, with pill photos">
   <img src="screenshots/pill-guide.png" width="200" alt="Pill identification guide: two photos, front and flipped">
+  <img src="screenshots/chat.png" width="200" alt="똑똑약사AI answering whether a cold medicine and Tylenol can be taken together">
   <img src="screenshots/family.png" width="200" alt="Family: receive a family member's records or share your own">
+  <img src="screenshots/easy-mode.png" width="200" alt="Easy mode: one big button, a call-family button and what this medicine is">
 </p>
 
 ## Pill identification, step by step

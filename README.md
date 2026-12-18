@@ -61,7 +61,7 @@ Started in April 2026 as a capstone design project. The capstone version (v1, Ex
 | Nov 24–25 | Ask 똑똑약사AI from inside any medicine's detail page |
 | Dec 19 | Pill results as one page per pill with a fix-and-re-rank flow; App Store build configuration |
 
-<details>
+<details markdown="1">
 <summary>All releases (Korean titles, as recorded)</summary>
 
 | Date | Release | Change |

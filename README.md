@@ -2,7 +2,7 @@
 
 **A medication companion for Korean families: scan a prescription, identify a loose pill from a photo, and never miss a dose.**
 
-Yakssok (약쏙, "pills, neatly") is an iOS and Android app built with Expo / React Native. It turns the paper a Korean pharmacy hands you into a schedule, explains each medicine in plain words, and lets a family member keep an eye on a parent's doses.
+Yakssok (약쏙, "pills, neatly") is an iOS and Android app I designed and built solo with Expo / React Native, from the app to the servers. It turns the paper a Korean pharmacy hands you into a schedule, explains each medicine in plain words, and lets a family member keep an eye on a parent's doses.
 
 The App Store and Google Play launch is being prepared now. The source code lives in a private repository; this page shows what the app does and how it is built.
 
@@ -41,7 +41,7 @@ The App Store and Google Play launch is being prepared now. The source code live
 
 ## Why I built it
 
-Older patients in Korea often go home with several bags of pills from different clinics and pharmacies, and lose track of which pill is which once they are out of the bag. Families worry from far away. Yakssok started as a university capstone design project and grew into a full app.
+Older patients in Korea often go home with several bags of pills from different clinics and pharmacies, and lose track of which pill is which once they are out of the bag. Families worry from far away. Yakssok started as a university capstone design project, and I kept building it on my own into a full app.
 
 ## Privacy and safety
 
@@ -54,7 +54,7 @@ Older patients in Korea often go home with several bags of pills from different 
 
 ## 한국어 소개
 
-**약쏙은 처방전을 찍으면 복약 일정을 만들어 주고, 알약 사진으로 어떤 약인지 찾아 주고, 가족이 함께 챙길 수 있게 해 주는 복약 관리 앱이에요.**
+**약쏙은 혼자 기획하고 만든 앱이에요. 처방전을 찍으면 복약 일정을 만들어 주고, 알약 사진으로 어떤 약인지 찾아 주고, 가족이 함께 챙길 수 있게 해 주는 복약 관리 앱이에요.**
 
 - **처방전·약봉투 등록**: 사진을 찍으면 약 이름을 읽어 식약처 정보와 연결하고, 먹는 때를 정해 알려 줘요.
 - **알약 사진으로 찾기**: 알약을 펼쳐 한 번, 그 자리에서 뒤집어 한 번 찍으면 식약처 낱알식별 정보 25,490개 중에서 휴대폰 안에서 찾아요. 알약마다 후보를 최대 3개 보여 주고, 맞는 게 없으면 글자·모양·색을 고쳐 바로 다시 찾아요.
